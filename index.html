@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Fake Video Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>AI Fake Video Detector</h1>
+        <p>Upload a video to check if it’s real or manipulated.</p>
+    </header>
+
+    <main>
+        <div class="upload-box">
+            <input type="file" id="videoInput" accept="video/*">
+            <button id="analyzeBtn">Analyze Video</button>
+        </div>
+
+        <div class="video-preview">
+            <video id="previewVideo" controls></video>
+        </div>
+
+        <div class="result-box" id="resultBox">
+            <p>Detection result will appear here...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 AI Fake Video Detection Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
